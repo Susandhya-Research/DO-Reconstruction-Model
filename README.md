@@ -1,6 +1,2 @@
 # DO-Reconstruction-Model
-Hourly dissolved oxygen reconstruction using ridge regression.
-
-The dissolved oxygen reconstruction model is designed to be executed independently for each water depth. Eight depth-specific input datasets are provided, corresponding to 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5 and 4.0 m depths.
-
-The same R script is applicable to all eight datasets. To reconstruct dissolved oxygen at a particular depth, users are required to specify the corresponding input CSV file and output directory in the settings section of the script. All other model settings remain unchanged.
+The provided R script implements the dissolved oxygen reconstruction model for an individual water depth. In this study, the model was executed independently for eight water depths ranging from 0.5 to 4.0 m at 0.5 m intervals. Users can reproduce the depth-specific results by changing the input CSV file and output directory in the settings section of the script. The model formulation and regularization parameter remain unchanged across all depths, while regression coefficients are estimated independently for each day and depth.
